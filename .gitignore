@@ -1,0 +1,42 @@
+# Fichiers R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+
+# Fichiers RStudio
+.Ruserdata
+
+# Fichiers Excel temporaires
+~$*.xlsx
+~$*.xls
+*.xlk
+
+# Fichiers SQL Server
+*.mdf
+*.ldf
+*.ndf
+
+# Fichiers Power BI
+*.pbix.cache
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+
+# Dossiers
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Fichiers de sortie (optionnel - décommentez si vous ne voulez pas les versionner)
+# images/*.png
+# images/*.jpg

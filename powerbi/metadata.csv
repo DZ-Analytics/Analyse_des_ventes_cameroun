@@ -1,0 +1,8 @@
+Table,Description,Nombre_Lignes,Nombre_Colonnes
+Table_Faits,Données de vente détaillées avec toutes les jointures,200,39
+Dim_Temps,Dimension temporelle pour l'analyse par période,175,11
+Dim_Client,Informations clients avec catégorisation,50,12
+Dim_Produit,Informations produits avec marges,25,13
+Agregat_Mensuel,Données agrégées par mois,24,8
+Agregat_Cat_Region,Données agrégées par catégorie et région,57,5
+Top_Clients,Classement des clients par chiffre d'affaires,50,9

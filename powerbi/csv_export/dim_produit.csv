@@ -1,0 +1,26 @@
+Unnamed: 0,ID_Produit,Nom_Produit,Catégorie,Prix_Unitaire,Coût_Unitaire,Stock_Disponible,Seuil_Alerte,Fournisseur,Date_Ajout,Marge_Unitaire,Taux_Marge,Statut_Stock
+,PRD001,Café Arabica 250g,Boissons,3500,2100,150,30,Café du Cameroun,2023-01-15,1400,40.0,Stock Élevé
+,PRD002,Cacao en Poudre 500g,Boissons,4200,2500,80,20,Chocolaterie du Cameroun,2023-01-20,1700,40.48,Stock Élevé
+,PRD003,Huile de Palme 1L,Alimentation,2800,1680,200,50,Socapalm,2023-02-01,1120,40.0,Stock Élevé
+,PRD004,Bananes Plantain (kg),Alimentation,800,480,500,100,Coopérative Agricole,2023-02-10,320,40.0,Stock Élevé
+,PRD005,Manioc Frais (kg),Alimentation,600,360,400,80,Coopérative Agricole,2023-02-15,240,40.0,Stock Élevé
+,PRD006,Tissu Wax Authentique,Textile,15000,9000,60,15,CICAM,2023-03-01,6000,40.0,Stock Élevé
+,PRD007,Pagne Traditionnel,Textile,12000,7200,45,10,CICAM,2023-03-05,4800,40.0,Stock Élevé
+,PRD008,Bois de Construction (m³),Matériaux,85000,51000,25,5,Rougier Cameroun,2023-03-15,34000,40.0,Stock Élevé
+,PRD009,Ciment CPJ 42.5 (50kg),Matériaux,7200,4320,300,60,Cimencam,2023-04-01,2880,40.0,Stock Élevé
+,PRD010,Fer à Béton 12mm (barre),Matériaux,8500,5100,150,30,Alucam,2023-04-10,3400,40.0,Stock Élevé
+,PRD011,Bière Castel (pack 6),Boissons,4800,2880,250,50,SABC,2023-04-15,1920,40.0,Stock Élevé
+,PRD012,Eau Minérale 1.5L (pack),Boissons,2400,1440,400,80,Source du Pays,2023-05-01,960,40.0,Stock Élevé
+,PRD013,Jus de Ananas 1L,Boissons,1800,1080,120,25,Boisaco,2023-05-10,720,40.0,Stock Élevé
+,PRD014,Riz Importé 50kg,Alimentation,28500,17100,100,20,Importateur,2023-05-15,11400,40.0,Stock Élevé
+,PRD015,Haricot Rouge (kg),Alimentation,1500,900,180,35,Coopérative Agricole,2023-06-01,600,40.0,Stock Élevé
+,PRD016,Maïs en Grains (kg),Alimentation,700,420,350,70,Coopérative Agricole,2023-06-10,280,40.0,Stock Élevé
+,PRD017,Arachides Grillées (kg),Alimentation,2500,1500,90,18,Coopérative Agricole,2023-06-15,1000,40.0,Stock Élevé
+,PRD018,Savon de Toilette,Hygiène,800,480,300,60,Soca,2023-07-01,320,40.0,Stock Élevé
+,PRD019,Detergent Lessive 1kg,Hygiène,3500,2100,150,30,Soca,2023-07-10,1400,40.0,Stock Élevé
+,PRD020,Crème Nivea 200ml,Hygiène,4500,2700,80,15,Importateur,2023-07-15,1800,40.0,Stock Élevé
+,PRD021,Téléphone Portable Basique,Électronique,25000,15000,40,8,Importateur,2023-08-01,10000,40.0,Stock Élevé
+,PRD022,Radio Solaire,Électronique,18000,10800,25,5,Importateur,2023-08-10,7200,40.0,Stock Élevé
+,PRD023,Lampe Torche LED,Électronique,3500,2100,100,20,Importateur,2023-08-15,1400,40.0,Stock Élevé
+,PRD024,Piles Alcalines (pack 4),Électronique,2500,1500,200,40,Importateur,2023-09-01,1000,40.0,Stock Élevé
+,PRD025,Cahier 200 pages,Papeterie,1200,720,500,100,Société Camerounaise Papeterie,2023-09-10,480,40.0,Stock Élevé
